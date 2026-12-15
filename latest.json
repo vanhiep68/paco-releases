@@ -1,0 +1,12 @@
+{
+  "ban": "1.12.19",
+  "ngay": "2026-12-15",
+  "ghiChu": "Kênh cập nhật mới; bỏ báo lệch giả đối chiếu bên liên quan – vay",
+  "khongKhoa": null,
+  "coKhoa": {
+    "tep": "Cap_nhat_PACO_1.12.19_co_khoa.paco",
+    "url": "releases/Cap_nhat_PACO_1.12.19_co_khoa.paco",
+    "ma": "f93a7100142d",
+    "sha256": "7b6dca276bc4187b9897962c97c97a401a4adb618fd1a65be9c033e49d900f4c"
+  }
+}
