@@ -1,12 +1,12 @@
 {
-  "ban": "1.12.20",
+  "ban": "1.12.21",
   "ngay": "2026-12-16",
-  "ghiChu": "1.12.20: lập báo cáo đúng hơn – LCTT (lãi tiền gửi có kỳ hạn, lãi vay qua công nợ, vay mượn TK 338, bảng kê TSCĐ, chi hộ 16/17, tỷ giá cuối kỳ), KQKD mã 24, đọc bảng khấu hao song ngữ; bớt việc báo sai; bảng thuyết minh tự tính lại, nút Cộng nhóm / Tổng cộng; mục Giả định hoạt động liên tục",
+  "ghiChu": "1.12.21: khung báo cáo năm trước (thuế GTGT thuần, tên dòng theo năm trước, tên bên cho vay), giảm việc gộp cùng gốc, thẻ Tiền thuê đất trả một lần, menu cây 6 bước luôn mở, logo cũ",
   "khongKhoa": null,
   "coKhoa": {
-    "tep": "Cap_nhat_PACO_1.12.20_co_khoa.paco",
-    "url": "releases/Cap_nhat_PACO_1.12.20_co_khoa.paco",
-    "ma": "c1f1428b1152",
-    "sha256": "599fae0ce2cd0dfbb770e9290405a6f62a601b28a5aa761a45e81f9ccd2e03bc"
+    "tep": "Cap_nhat_PACO_1.12.21_co_khoa.paco",
+    "url": "releases/Cap_nhat_PACO_1.12.21_co_khoa.paco",
+    "ma": "3b87c078f2bf",
+    "sha256": "4d74733f772757a2e3654d3943a6dd440800fb4b79a5d7650ae9aa6aeede9984"
   }
 }
