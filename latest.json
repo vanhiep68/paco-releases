@@ -1,12 +1,12 @@
 {
-  "ban": "1.12.19",
-  "ngay": "2026-12-15",
-  "ghiChu": "Kênh cập nhật mới; bỏ báo lệch giả đối chiếu bên liên quan – vay",
+  "ban": "1.12.20",
+  "ngay": "2026-12-16",
+  "ghiChu": "1.12.20: lập báo cáo đúng hơn – LCTT (lãi tiền gửi có kỳ hạn, lãi vay qua công nợ, vay mượn TK 338, bảng kê TSCĐ, chi hộ 16/17, tỷ giá cuối kỳ), KQKD mã 24, đọc bảng khấu hao song ngữ; bớt việc báo sai; bảng thuyết minh tự tính lại, nút Cộng nhóm / Tổng cộng; mục Giả định hoạt động liên tục",
   "khongKhoa": null,
   "coKhoa": {
-    "tep": "Cap_nhat_PACO_1.12.19_co_khoa.paco",
-    "url": "releases/Cap_nhat_PACO_1.12.19_co_khoa.paco",
-    "ma": "f93a7100142d",
-    "sha256": "7b6dca276bc4187b9897962c97c97a401a4adb618fd1a65be9c033e49d900f4c"
+    "tep": "Cap_nhat_PACO_1.12.20_co_khoa.paco",
+    "url": "releases/Cap_nhat_PACO_1.12.20_co_khoa.paco",
+    "ma": "c1f1428b1152",
+    "sha256": "599fae0ce2cd0dfbb770e9290405a6f62a601b28a5aa761a45e81f9ccd2e03bc"
   }
 }
