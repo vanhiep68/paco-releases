@@ -1,12 +1,12 @@
 {
-  "ban": "1.13.0",
+  "ban": "1.13.1",
   "ngay": "2026-12-16",
-  "ghiChu": "1.13.0: giao diện gọn toàn app (nút 3D, danh sách dạng bảng, việc cần làm lên đầu, nút Tiếp), màn Nạp mới – kéo thả, nạp bảng thuyết minh làm sẵn có đối chiếu, nạp lại nhiều lần; sửa thanh trên tràn ở màn hẹp",
+  "ghiChu": "1.13.1: thanh trên + menu trái mới, màn Nạp hai bên, mỗi bản F một thư mục, sửa đoạn nhấn mạnh, đọc .DH",
   "khongKhoa": null,
   "coKhoa": {
-    "tep": "Cap_nhat_PACO_1.13.0_co_khoa.paco",
-    "url": "releases/Cap_nhat_PACO_1.13.0_co_khoa.paco",
-    "ma": "af1a02dc1f4b",
-    "sha256": "921745663520fc9e942d418135b72d0de29d3091f9140a4a68088d840c38b49c"
+    "tep": "Cap_nhat_PACO_1.13.1_co_khoa.paco",
+    "url": "releases/Cap_nhat_PACO_1.13.1_co_khoa.paco",
+    "ma": "311c66e3bdb7",
+    "sha256": "9951608e76961545dbc86d88db51f3c009f34edaf7bb94d5803d7b957850e212"
   }
 }
