@@ -1,14 +1,14 @@
 {
-  "ban": "1.14.0",
+  "ban": "1.15.0",
   "ngay": "2026-12-17",
-  "ghiChu": "Ô Chứng từ tự đọc hợp đồng scan + tự điền; kênh cập nhật mã hóa (máy bản cũ cài zip một lần)",
+  "ghiChu": "1.15.0: lập từ Excel BCKT mẫu, Excel đủ sheet TM / CPYT / USD, giao diện 2.2, dòng phiên bản",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.14.0.paco",
-    "url": "releases/Cap_nhat_PACO_1.14.0.paco",
-    "ma": "d8546577b889",
-    "sha256": "47b9aac6809b8de56082213e5742ddedce8942da99a0fb045524e9dde0f33278",
+    "tep": "Cap_nhat_PACO_1.15.0.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.0.paco",
+    "ma": "a6e87c524880",
+    "sha256": "fef156e518b33119c17dfb745c1bc7435aecadc90b3594cd2ae2ed4f6552ca27",
     "maHoa": "AES-256-GCM"
   }
 }
