@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.0",
+  "ban": "1.15.1",
   "ngay": "2026-12-17",
-  "ghiChu": "1.15.0: lập từ Excel BCKT mẫu, Excel đủ sheet TM / CPYT / USD, giao diện 2.2, dòng phiên bản",
+  "ghiChu": "1.15.1: 7 sửa giao diện – bảng thuyết minh gọn thẳng hàng, hoạt động liên tục ở Ý kiến, bên liên quan không bù trừ số dư + chọn mã có số dư, BCKT năm trước màn riêng, Tỷ giá theo thứ tự nhập → kết quả → bút toán, tiêu đề bảng bám đầu màn",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.0.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.0.paco",
-    "ma": "a6e87c524880",
-    "sha256": "fef156e518b33119c17dfb745c1bc7435aecadc90b3594cd2ae2ed4f6552ca27",
+    "tep": "Cap_nhat_PACO_1.15.1.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.1.paco",
+    "ma": "1e453932c072",
+    "sha256": "ff7f25c3907d5b0e36d4bd35a285de6b9daf00a4f8d619689652685244b52d85",
     "maHoa": "AES-256-GCM"
   }
 }
