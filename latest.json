@@ -1,12 +1,14 @@
 {
-  "ban": "1.13.1",
-  "ngay": "2026-12-16",
-  "ghiChu": "1.13.1: thanh trên + menu trái mới, màn Nạp hai bên, mỗi bản F một thư mục, sửa đoạn nhấn mạnh, đọc .DH",
+  "ban": "1.14.0",
+  "ngay": "2026-12-17",
+  "ghiChu": "Ô Chứng từ tự đọc hợp đồng scan + tự điền; kênh cập nhật mã hóa (máy bản cũ cài zip một lần)",
+  "coKhoa": null,
   "khongKhoa": null,
-  "coKhoa": {
-    "tep": "Cap_nhat_PACO_1.13.1_co_khoa.paco",
-    "url": "releases/Cap_nhat_PACO_1.13.1_co_khoa.paco",
-    "ma": "311c66e3bdb7",
-    "sha256": "9951608e76961545dbc86d88db51f3c009f34edaf7bb94d5803d7b957850e212"
+  "chung": {
+    "tep": "Cap_nhat_PACO_1.14.0.paco",
+    "url": "releases/Cap_nhat_PACO_1.14.0.paco",
+    "ma": "d8546577b889",
+    "sha256": "47b9aac6809b8de56082213e5742ddedce8942da99a0fb045524e9dde0f33278",
+    "maHoa": "AES-256-GCM"
   }
 }
