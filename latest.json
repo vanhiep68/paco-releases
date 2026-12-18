@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.2",
+  "ban": "1.15.3",
   "ngay": "2026-12-18",
-  "ghiChu": "1.15.2: thanh trên gọn ở màn hẹp (1280–1480) – nút cài đặt và phóng to không còn bị đẩy ra ngoài",
+  "ghiChu": "1.15.3: nạp thư mục bỏ qua file không mở được (đường dẫn dài) và đọc tiếp; báo BCKT bản tiếng Hoa; sửa đọc sổ công nợ có cột thừa (331 lệch); đối chiếu TM có dòng dự phòng; 3 sửa giao diện",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.2.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.2.paco",
-    "ma": "94e57ace433c",
-    "sha256": "8356ed7f2026e48b5dfd3a64d9b7d35a37d02096c5d0d371ca50be496fa5ceec",
+    "tep": "Cap_nhat_PACO_1.15.3.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.3.paco",
+    "ma": "6821091bec27",
+    "sha256": "f9c554a060277481c77f0e43e884b36103e0b0f2eb1728ab2497669c5dc866c9",
     "maHoa": "AES-256-GCM"
   }
 }
