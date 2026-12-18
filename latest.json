@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.4",
+  "ban": "1.15.5",
   "ngay": "2026-12-18",
-  "ghiChu": "1.15.4: nhân sự đọc đủ từ BCKT năm trước (ÔNG/BÀ chữ hoa, tên chủ đầu tư); nút Lấy lại theo BCKT; dòng tài liệu Đã bỏ dùng · Dùng lại; kéo thả file vào dòng tài liệu",
+  "ghiChu": "1.15.5: BCKT năm trước bắt buộc ở bước Nạp (nạp / lấy số từ file / không có BCKT / công ty năm đầu); đọc đủ chủ đầu tư và câu GCN của BCKT năm trước; MST scan đọc nhầm không báo lệch",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.4.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.4.paco",
-    "ma": "34768d966b08",
-    "sha256": "46467977f2ac0b52b7666508939ab2f5319a759268da17ffb6d31ff4e63dfbcc",
+    "tep": "Cap_nhat_PACO_1.15.5.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.5.paco",
+    "ma": "d9d2d85718e8",
+    "sha256": "07e064da25e353a60f878d4d1d6de43620cd3ae6cddf618fd0dff72dc8ddca90",
     "maHoa": "AES-256-GCM"
   }
 }
