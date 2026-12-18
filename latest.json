@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.1",
-  "ngay": "2026-12-17",
-  "ghiChu": "1.15.1: 7 sửa giao diện – bảng thuyết minh gọn thẳng hàng, hoạt động liên tục ở Ý kiến, bên liên quan không bù trừ số dư + chọn mã có số dư, BCKT năm trước màn riêng, Tỷ giá theo thứ tự nhập → kết quả → bút toán, tiêu đề bảng bám đầu màn",
+  "ban": "1.15.2",
+  "ngay": "2026-12-18",
+  "ghiChu": "1.15.2: thanh trên gọn ở màn hẹp (1280–1480) – nút cài đặt và phóng to không còn bị đẩy ra ngoài",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.1.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.1.paco",
-    "ma": "1e453932c072",
-    "sha256": "ff7f25c3907d5b0e36d4bd35a285de6b9daf00a4f8d619689652685244b52d85",
+    "tep": "Cap_nhat_PACO_1.15.2.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.2.paco",
+    "ma": "94e57ace433c",
+    "sha256": "8356ed7f2026e48b5dfd3a64d9b7d35a37d02096c5d0d371ca50be496fa5ceec",
     "maHoa": "AES-256-GCM"
   }
 }
