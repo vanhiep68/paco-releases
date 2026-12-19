@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.6",
+  "ban": "1.15.7",
   "ngay": "2026-12-19",
-  "ghiChu": "1.15.6: app tự truy gốc mọi lệch (ghi âm NKC, BCĐSPS + NKC cùng lần gửi, lệch lẻ tự sửa, đầu năm bù trừ như BCKT, lương T13 / 352, sổ công nợ nêu đối tượng); thông tin công ty theo BCKT năm trước, bảng Khác năm trước, giấy chứng nhận mới; bảng dài giữ tiêu đề",
+  "ghiChu": "1.15.7: thuyết minh theo khung báo cáo kiểm toán năm trước của từng khách (đề mục, dòng, thứ tự, bộ cột); chi phí chờ phân bổ tách theo từng khoản, thuê đất trả một lần tự tách vào LCTT và chi phí yếu tố; vay tách theo từng ngân hàng; danh sách doanh thu bên liên quan có Gốc USD",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.6.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.6.paco",
-    "ma": "80dac0e4e23f",
-    "sha256": "3b097db3cfcd6594aa7aee95c4b46b07765da02a98cf57056afe12d30d6962d8",
+    "tep": "Cap_nhat_PACO_1.15.7.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.7.paco",
+    "ma": "f9acc75eb54e",
+    "sha256": "849c694fc2634165254039455d2fe3847367361354e3419801ef6c28c85104bf",
     "maHoa": "AES-256-GCM"
   }
 }
