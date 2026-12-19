@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.5",
-  "ngay": "2026-12-18",
-  "ghiChu": "1.15.5: BCKT năm trước bắt buộc ở bước Nạp (nạp / lấy số từ file / không có BCKT / công ty năm đầu); đọc đủ chủ đầu tư và câu GCN của BCKT năm trước; MST scan đọc nhầm không báo lệch",
+  "ban": "1.15.6",
+  "ngay": "2026-12-19",
+  "ghiChu": "1.15.6: app tự truy gốc mọi lệch (ghi âm NKC, BCĐSPS + NKC cùng lần gửi, lệch lẻ tự sửa, đầu năm bù trừ như BCKT, lương T13 / 352, sổ công nợ nêu đối tượng); thông tin công ty theo BCKT năm trước, bảng Khác năm trước, giấy chứng nhận mới; bảng dài giữ tiêu đề",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.5.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.5.paco",
-    "ma": "d9d2d85718e8",
-    "sha256": "07e064da25e353a60f878d4d1d6de43620cd3ae6cddf618fd0dff72dc8ddca90",
+    "tep": "Cap_nhat_PACO_1.15.6.paco",
+    "url": "releases/Cap_nhat_PACO_1.15.6.paco",
+    "ma": "80dac0e4e23f",
+    "sha256": "3b097db3cfcd6594aa7aee95c4b46b07765da02a98cf57056afe12d30d6962d8",
     "maHoa": "AES-256-GCM"
   }
 }
