@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.1",
+  "ban": "1.16.2",
   "ngay": "2026-12-20",
-  "ghiChu": "1.16.1: đọc BCKT năm trước bản scan (cả kỳ đầu) + khung thuyết minh từ bản scan; đọc thêm sao kê PDF MSB/IVB/MB và sổ chi tiết ngoại tệ; tên dòng thuyết minh gộp theo đúng năm trước; bên liên quan xem bút toán (Ctrl+B), thêm dòng tay",
+  "ghiChu": "1.16.2: niên độ khác năm dương lịch (01/04, 01/07…) lập đúng kỳ, năm in theo kỳ báo cáo; bên liên quan có dòng Chưa gán + Gán cho bên…, sửa ngay trong bảng; chi phí yếu tố kéo cột, tự thêm yếu tố; gợi ý số tách ở Phân loại; nút nhập NG hết khấu hao; đọc thêm bảng khấu hao EZSoft / TCVN3",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.1.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.1.paco",
-    "ma": "849ed2dae380",
-    "sha256": "a2896bd01bcf5e74c161b2065559c717a317aea9a01f8dc60777c735aa8779dd",
+    "tep": "Cap_nhat_PACO_1.16.2.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.2.paco",
+    "ma": "a1898edd8227",
+    "sha256": "49a7a42db7e9d102a393ef67d0ac29f9b21dee367dec309adc4f94a77d1061c1",
     "maHoa": "AES-256-GCM"
   }
 }
