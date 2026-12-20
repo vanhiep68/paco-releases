@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.2",
+  "ban": "1.16.3",
   "ngay": "2026-12-20",
-  "ghiChu": "1.16.2: niên độ khác năm dương lịch (01/04, 01/07…) lập đúng kỳ, năm in theo kỳ báo cáo; bên liên quan có dòng Chưa gán + Gán cho bên…, sửa ngay trong bảng; chi phí yếu tố kéo cột, tự thêm yếu tố; gợi ý số tách ở Phân loại; nút nhập NG hết khấu hao; đọc thêm bảng khấu hao EZSoft / TCVN3",
+  "ghiChu": "1.16.3: thuyết minh bên liên quan khớp thêm theo tên trên sổ công nợ (bút toán thu nhập / chi phí khác không ghi mã đối tượng); bảng thuế giữ 6 cột khi năm nay mới có số phải thu Nhà nước, nhật ký ghi đúng lý do",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.2.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.2.paco",
-    "ma": "a1898edd8227",
-    "sha256": "49a7a42db7e9d102a393ef67d0ac29f9b21dee367dec309adc4f94a77d1061c1",
+    "tep": "Cap_nhat_PACO_1.16.3.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.3.paco",
+    "ma": "b6007458ddd1",
+    "sha256": "a2fd66f4c91643858e77e775d9748a21972645ef7aaa726fa1ffb6c250e01dad",
     "maHoa": "AES-256-GCM"
   }
 }
