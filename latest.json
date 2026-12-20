@@ -1,14 +1,14 @@
 {
-  "ban": "1.15.9",
+  "ban": "1.16.0",
   "ngay": "2026-12-20",
-  "ghiChu": "1.15.9: Báo cáo giai đoạn – kỳ đầu mới thành lập (Giai đoạn từ … đến …, Số đầu kỳ, TM Kỳ kế toán đầu tiên), năm thứ hai tự nhận từ BCKT năm trước, kỳ đầu gộp tối đa 15 tháng; dòng Kỳ báo cáo 3 nút ở bước Nạp",
+  "ghiChu": "1.16.0: file giải trình riêng; thuyết minh sự kiện sau, cam kết vốn, nợ tiềm tàng, biến động lớn có gốc; tự kiểm bản mới mỗi 30 phút (bấm dòng phiên bản để kiểm ngay); Kỳ báo cáo năm nay ở Thông tin khách; chặn khi niên độ khác năm dương lịch",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.15.9.paco",
-    "url": "releases/Cap_nhat_PACO_1.15.9.paco",
-    "ma": "48686856ad30",
-    "sha256": "94a2498b2c9abaafbc320155222d459c30be78b941e0a376357d314f9e7c4e12",
+    "tep": "Cap_nhat_PACO_1.16.0.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.0.paco",
+    "ma": "61eb2b2df60e",
+    "sha256": "20911d071dbdc0999ac80fbdca7f7c0dc276efe93e88f6e3c4517ec294dda4a2",
     "maHoa": "AES-256-GCM"
   }
 }
