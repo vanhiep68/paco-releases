@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.3",
-  "ngay": "2026-12-20",
-  "ghiChu": "1.16.3: thuyết minh bên liên quan khớp thêm theo tên trên sổ công nợ (bút toán thu nhập / chi phí khác không ghi mã đối tượng); bảng thuế giữ 6 cột khi năm nay mới có số phải thu Nhà nước, nhật ký ghi đúng lý do",
+  "ban": "1.16.5",
+  "ngay": "2026-12-22",
+  "ghiChu": "Đọc được sheet CĐPS tiêu đề viết tắt (NỢ ĐK, PS NỢ, NỢ CK). Thuyết minh TSCĐ: thanh lý hết mà hao mòn lệch lẻ giữa các nhóm thì tự xử lý; số sửa tay có lý do được ghi nhận, không chặn in nữa.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.3.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.3.paco",
-    "ma": "b6007458ddd1",
-    "sha256": "a2fd66f4c91643858e77e775d9748a21972645ef7aaa726fa1ffb6c250e01dad",
+    "tep": "Cap_nhat_PACO_1.16.5.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.5.paco",
+    "ma": "a792161fcac5",
+    "sha256": "803bd0e476ac48c81917c805a7874c44eb9ef60c72dacd5c998cdc466e5da24f",
     "maHoa": "AES-256-GCM"
   }
 }
