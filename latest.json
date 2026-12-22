@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.5",
+  "ban": "1.16.6",
   "ngay": "2026-12-22",
-  "ghiChu": "Đọc được sheet CĐPS tiêu đề viết tắt (NỢ ĐK, PS NỢ, NỢ CK). Thuyết minh TSCĐ: thanh lý hết mà hao mòn lệch lẻ giữa các nhóm thì tự xử lý; số sửa tay có lý do được ghi nhận, không chặn in nữa.",
+  "ghiChu": "Tiền mượn ghi TK 338 / 138 lên đúng mã 33 / 34, 23 / 24 của LCTT; tự lập bảng chi tiết tiền mượn dưới thuyết minh và đối chiếu; bảng Nợ phải trả báo cáo không hoạt động liên tục có lại đường kẻ dưới",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.5.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.5.paco",
-    "ma": "a792161fcac5",
-    "sha256": "803bd0e476ac48c81917c805a7874c44eb9ef60c72dacd5c998cdc466e5da24f",
+    "tep": "Cap_nhat_PACO_1.16.6.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.6.paco",
+    "ma": "541a8a03e159",
+    "sha256": "8d569fda27e8d1c3da601c11336e68166ea4ee76925d8402501c4d27ea85a199",
     "maHoa": "AES-256-GCM"
   }
 }
