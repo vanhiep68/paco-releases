@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.7",
+  "ban": "1.16.8",
   "ngay": "2026-12-22",
-  "ghiChu": "Báo cáo giải thể: chọn bằng 3 nút ở Loại báo cáo, chữ giai đoạn / kỳ này tự đổi; tách lợi nhuận lũy kế và năm nay khi trái dấu; tiền bán tài sản thu trước hóa đơn lên mã 22; thuyết minh TSCĐ in nghiêng; mẫu Excel PACO gỡ liên kết ngoài",
+  "ghiChu": "Mục Công ty, trang đầu, người ký đọc đủ từ báo cáo năm trước và giấy phép; phải thu khác, phải trả khác, chi phí phải trả, chi phí trả trước vào đúng dòng như năm trước; chọn đúng nhật ký chung khớp kỳ; số năm trước không cộng đôi; thuyết minh TSCĐ thuê tài chính; khoản chưa rõ bản chất chặn bản chính thức",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.7.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.7.paco",
-    "ma": "2cf9666bf158",
-    "sha256": "99bd6da6d43b9a08dbe68465a79fd49daabd43bad4ba60914043862a9e43e616",
+    "tep": "Cap_nhat_PACO_1.16.8.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.8.paco",
+    "ma": "e3a68c3d961d",
+    "sha256": "12461d8b66364964420b2ac681fb66dd0099e5dec7169de8c329e0ac7af8d3b3",
     "maHoa": "AES-256-GCM"
   }
 }
