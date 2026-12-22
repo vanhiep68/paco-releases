@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.6",
+  "ban": "1.16.7",
   "ngay": "2026-12-22",
-  "ghiChu": "Tiền mượn ghi TK 338 / 138 lên đúng mã 33 / 34, 23 / 24 của LCTT; tự lập bảng chi tiết tiền mượn dưới thuyết minh và đối chiếu; bảng Nợ phải trả báo cáo không hoạt động liên tục có lại đường kẻ dưới",
+  "ghiChu": "Báo cáo giải thể: chọn bằng 3 nút ở Loại báo cáo, chữ giai đoạn / kỳ này tự đổi; tách lợi nhuận lũy kế và năm nay khi trái dấu; tiền bán tài sản thu trước hóa đơn lên mã 22; thuyết minh TSCĐ in nghiêng; mẫu Excel PACO gỡ liên kết ngoài",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.6.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.6.paco",
-    "ma": "541a8a03e159",
-    "sha256": "8d569fda27e8d1c3da601c11336e68166ea4ee76925d8402501c4d27ea85a199",
+    "tep": "Cap_nhat_PACO_1.16.7.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.7.paco",
+    "ma": "2cf9666bf158",
+    "sha256": "99bd6da6d43b9a08dbe68465a79fd49daabd43bad4ba60914043862a9e43e616",
     "maHoa": "AES-256-GCM"
   }
 }
