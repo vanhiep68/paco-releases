@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.10",
+  "ban": "1.17.0",
   "ngay": "2026-12-23",
-  "ghiChu": "Ô B lập báo cáo thẳng từ Excel BCKT mẫu, không cần BCĐSPS hay nhật ký chung; lệch số thì chỉ rõ ô cần sửa trong Excel; sửa nút Giữ kỳ và dòng giảm trừ doanh thu khi xuất Excel.",
+  "ghiChu": "Thuyết minh Tiền in từng ngân hàng; nhập tỷ giá, sửa tên ngân hàng tại bảng; nút ＋ Câu và Xoay ngang ở thuyết minh; ＋ Khách không còn hiện tên khách cũ; LCTT mã 31 trừ vốn góp bằng công nợ; sửa lệch khi sổ có dòng TK 421 ngang cấp 4211 / 4212; bảng trong Excel BCKT mẫu copy thẳng sang Word",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.10.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.10.paco",
-    "ma": "29e190ce8244",
-    "sha256": "b1870dc1aa0073e52e06f494babe3ecf7414aae67390470ade58daeb4ed71965",
+    "tep": "Cap_nhat_PACO_1.17.0.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.0.paco",
+    "ma": "e97c6148afd9",
+    "sha256": "b88793cd65eda423c6297f83e4e7d96b00f60917b8319e4cac859d3de3dedad5",
     "maHoa": "AES-256-GCM"
   }
 }
