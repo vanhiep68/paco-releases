@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.9",
+  "ban": "1.16.10",
   "ngay": "2026-12-23",
-  "ghiChu": "Kéo thả file và thư mục vào màn Nạp đọc được; đọc thêm nhiều dạng sổ (tiêu đề song ngữ, viết tắt, hệ tài khoản riêng); lấy số năm trước từ BCTC khách khi chưa có BCKT; nút kết chuyển chi phí sản xuất còn dư; xuất luôn tải Word về; sửa màn hình bị cắt chữ",
+  "ghiChu": "Ô B lập báo cáo thẳng từ Excel BCKT mẫu, không cần BCĐSPS hay nhật ký chung; lệch số thì chỉ rõ ô cần sửa trong Excel; sửa nút Giữ kỳ và dòng giảm trừ doanh thu khi xuất Excel.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.9.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.9.paco",
-    "ma": "d4279c125025",
-    "sha256": "bca925b81b560c008bdc1dfc8fbcca938c3f7100f6d597470d6eb3e52fa39c79",
+    "tep": "Cap_nhat_PACO_1.16.10.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.10.paco",
+    "ma": "29e190ce8244",
+    "sha256": "b1870dc1aa0073e52e06f494babe3ecf7414aae67390470ade58daeb4ed71965",
     "maHoa": "AES-256-GCM"
   }
 }
