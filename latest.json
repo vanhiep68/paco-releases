@@ -1,14 +1,14 @@
 {
-  "ban": "1.16.8",
-  "ngay": "2026-12-22",
-  "ghiChu": "Mục Công ty, trang đầu, người ký đọc đủ từ báo cáo năm trước và giấy phép; phải thu khác, phải trả khác, chi phí phải trả, chi phí trả trước vào đúng dòng như năm trước; chọn đúng nhật ký chung khớp kỳ; số năm trước không cộng đôi; thuyết minh TSCĐ thuê tài chính; khoản chưa rõ bản chất chặn bản chính thức",
+  "ban": "1.16.9",
+  "ngay": "2026-12-23",
+  "ghiChu": "Kéo thả file và thư mục vào màn Nạp đọc được; đọc thêm nhiều dạng sổ (tiêu đề song ngữ, viết tắt, hệ tài khoản riêng); lấy số năm trước từ BCTC khách khi chưa có BCKT; nút kết chuyển chi phí sản xuất còn dư; xuất luôn tải Word về; sửa màn hình bị cắt chữ",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.16.8.paco",
-    "url": "releases/Cap_nhat_PACO_1.16.8.paco",
-    "ma": "e3a68c3d961d",
-    "sha256": "12461d8b66364964420b2ac681fb66dd0099e5dec7169de8c329e0ac7af8d3b3",
+    "tep": "Cap_nhat_PACO_1.16.9.paco",
+    "url": "releases/Cap_nhat_PACO_1.16.9.paco",
+    "ma": "d4279c125025",
+    "sha256": "bca925b81b560c008bdc1dfc8fbcca938c3f7100f6d597470d6eb3e52fa39c79",
     "maHoa": "AES-256-GCM"
   }
 }
