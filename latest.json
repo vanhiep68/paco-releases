@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.2",
+  "ban": "1.17.3",
   "ngay": "2026-12-24",
-  "ghiChu": "Dán bảng vay từ Word / Excel, nhập gốc ngoại tệ ngay tại công nợ, đọc CĐPS nhiều dạng hơn, chênh lệch tỷ giá vay chỉ lấy đánh giá lại 31/12, sửa thuyết minh không hỏi lý do, sửa báo lệch thuế",
+  "ghiChu": "Sửa tận gốc các chỗ báo lệch (LCTT, vay, đầu tư, TSCĐ, thuế); dự thảo xuất được bất cứ lúc nào; Ngắn hạn / Dài hạn không a / b; nhập gốc ngoại tệ có số thập phân, vốn góp ngoại tệ; chi phí theo yếu tố hiện bảng từng tài khoản",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.2.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.2.paco",
-    "ma": "138473e8c23a",
-    "sha256": "a708e1e3a5276ca438663ece30cc4cf0a8d8a8ed1bf867d40232e5cf775f2c13",
+    "tep": "Cap_nhat_PACO_1.17.3.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.3.paco",
+    "ma": "c9e422239d6f",
+    "sha256": "44de81f7361addc926fcab9ef0759cfede59a4f4acc097cb7e8505394e35d3ef",
     "maHoa": "AES-256-GCM"
   }
 }
