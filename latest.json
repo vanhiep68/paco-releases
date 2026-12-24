@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.1",
+  "ban": "1.17.2",
   "ngay": "2026-12-24",
-  "ghiChu": "Hết báo thừa “chưa xác định được số dư nguyên tệ” khi app đã lấy được số; đọc được sổ chi tiết tiền gửi xuất theo chính nguyên tệ (USD)",
+  "ghiChu": "Dán bảng vay từ Word / Excel, nhập gốc ngoại tệ ngay tại công nợ, đọc CĐPS nhiều dạng hơn, chênh lệch tỷ giá vay chỉ lấy đánh giá lại 31/12, sửa thuyết minh không hỏi lý do, sửa báo lệch thuế",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.1.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.1.paco",
-    "ma": "3ac7664f41a8",
-    "sha256": "73d3c6ca02e5a0c9b320d62463b2af7c35628636590b0f49d1342393b247bef8",
+    "tep": "Cap_nhat_PACO_1.17.2.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.2.paco",
+    "ma": "138473e8c23a",
+    "sha256": "a708e1e3a5276ca438663ece30cc4cf0a8d8a8ed1bf867d40232e5cf775f2c13",
     "maHoa": "AES-256-GCM"
   }
 }
