@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.0",
-  "ngay": "2026-12-23",
-  "ghiChu": "Thuyết minh Tiền in từng ngân hàng; nhập tỷ giá, sửa tên ngân hàng tại bảng; nút ＋ Câu và Xoay ngang ở thuyết minh; ＋ Khách không còn hiện tên khách cũ; LCTT mã 31 trừ vốn góp bằng công nợ; sửa lệch khi sổ có dòng TK 421 ngang cấp 4211 / 4212; bảng trong Excel BCKT mẫu copy thẳng sang Word",
+  "ban": "1.17.1",
+  "ngay": "2026-12-24",
+  "ghiChu": "Hết báo thừa “chưa xác định được số dư nguyên tệ” khi app đã lấy được số; đọc được sổ chi tiết tiền gửi xuất theo chính nguyên tệ (USD)",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.0.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.0.paco",
-    "ma": "e97c6148afd9",
-    "sha256": "b88793cd65eda423c6297f83e4e7d96b00f60917b8319e4cac859d3de3dedad5",
+    "tep": "Cap_nhat_PACO_1.17.1.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.1.paco",
+    "ma": "3ac7664f41a8",
+    "sha256": "73d3c6ca02e5a0c9b320d62463b2af7c35628636590b0f49d1342393b247bef8",
     "maHoa": "AES-256-GCM"
   }
 }
