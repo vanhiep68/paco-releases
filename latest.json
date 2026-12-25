@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.6",
+  "ban": "1.17.7",
   "ngay": "2026-12-25",
-  "ghiChu": "1.17.6: thuyết minh ngắn / dài hạn theo mẫu 2026, công nợ bốn thuyết minh riêng, TM vay thêm bảng chi tiết, Ctrl+G đến trang, xóa file đã nạp, sửa tay câu thuyết minh, tách 242 theo từng khoản, mẫu Excel TT99 mới",
+  "ghiChu": "Dán bảng ở mọi thuyết minh (chép từ Excel / Word, Ctrl+V tại thẻ); thuyết minh một kỳ hạn ghi ngắn hạn / dài hạn trên tiêu đề; bỏ ô lý do khi sửa bảng; bảng vay đã sửa tay hết chặn sai; mẫu Excel TT99 bỏ sheet trùng; Word đã sửa là bản gốc",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.6.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.6.paco",
-    "ma": "9cf96f529993",
-    "sha256": "42eb1414b862e53db2b45bde0e9e05d1f693015c95b7b4a21179f9923cdd2aac",
+    "tep": "Cap_nhat_PACO_1.17.7.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.7.paco",
+    "ma": "3522a8942a79",
+    "sha256": "31adbb725e66d8769fc62650b9831816a0355cc41fa8b0832f3f7d2ad77e9fad",
     "maHoa": "AES-256-GCM"
   }
 }
