@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.5",
+  "ban": "1.17.6",
   "ngay": "2026-12-25",
-  "ghiChu": "Excel mẫu PACO ra đúng số app; mẫu TT99 tách sheet thuyết minh copy sang Word; lãi tiền gửi nhập gốc trình bày gộp",
+  "ghiChu": "1.17.6: thuyết minh ngắn / dài hạn theo mẫu 2026, công nợ bốn thuyết minh riêng, TM vay thêm bảng chi tiết, Ctrl+G đến trang, xóa file đã nạp, sửa tay câu thuyết minh, tách 242 theo từng khoản, mẫu Excel TT99 mới",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.5.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.5.paco",
-    "ma": "94e7a509dbdf",
-    "sha256": "d0b806f1ded167f0d3f9a9840c738fa7e2b377b0079b9fbab1aa0b79fc416112",
+    "tep": "Cap_nhat_PACO_1.17.6.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.6.paco",
+    "ma": "9cf96f529993",
+    "sha256": "42eb1414b862e53db2b45bde0e9e05d1f693015c95b7b4a21179f9923cdd2aac",
     "maHoa": "AES-256-GCM"
   }
 }
