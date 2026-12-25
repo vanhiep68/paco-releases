@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.4",
-  "ngay": "2026-12-24",
-  "ghiChu": "Lọc việc báo thừa; đọc thêm sổ công nợ, bảng phân bổ, khấu hao; LCTT trực tiếp theo thuyết minh đã sửa; nút Gửi lỗi",
+  "ban": "1.17.5",
+  "ngay": "2026-12-25",
+  "ghiChu": "Excel mẫu PACO ra đúng số app; mẫu TT99 tách sheet thuyết minh copy sang Word; lãi tiền gửi nhập gốc trình bày gộp",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.4.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.4.paco",
-    "ma": "6548d48b9fb6",
-    "sha256": "66290e6e77938cb481d2ff8892b67028f18922e34d92251910ee91ed2aedeadb",
+    "tep": "Cap_nhat_PACO_1.17.5.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.5.paco",
+    "ma": "94e7a509dbdf",
+    "sha256": "d0b806f1ded167f0d3f9a9840c738fa7e2b377b0079b9fbab1aa0b79fc416112",
     "maHoa": "AES-256-GCM"
   }
 }
