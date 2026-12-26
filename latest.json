@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.7",
-  "ngay": "2026-12-25",
-  "ghiChu": "Dán bảng ở mọi thuyết minh (chép từ Excel / Word, Ctrl+V tại thẻ); thuyết minh một kỳ hạn ghi ngắn hạn / dài hạn trên tiêu đề; bỏ ô lý do khi sửa bảng; bảng vay đã sửa tay hết chặn sai; mẫu Excel TT99 bỏ sheet trùng; Word đã sửa là bản gốc",
+  "ban": "1.17.8",
+  "ngay": "2026-12-26",
+  "ghiChu": "Cỡ chữ bảng thuyết minh theo mẫu 2026; tên khách hàng / nhà cung cấp bỏ chữ dư; bảng bên liên quan có cột Gốc ngoại tệ; LCTT bớt báo lệch sai; đối chiếu ngay tại ô số; sửa xong tự tính lại",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.7.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.7.paco",
-    "ma": "3522a8942a79",
-    "sha256": "31adbb725e66d8769fc62650b9831816a0355cc41fa8b0832f3f7d2ad77e9fad",
+    "tep": "Cap_nhat_PACO_1.17.8.paco",
+    "url": "releases/Cap_nhat_PACO_1.17.8.paco",
+    "ma": "6c5e798bb0b0",
+    "sha256": "6a5661ed887c81ec613dcb8056b0dae05b73c0ba292e20f444c550944fe482a0",
     "maHoa": "AES-256-GCM"
   }
 }
