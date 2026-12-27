@@ -1,14 +1,14 @@
 {
-  "ban": "1.17.9",
-  "ngay": "2026-12-26",
-  "ghiChu": "Phân loại ngắn hạn / dài hạn cuối năm theo bằng chứng; bên liên quan tự khớp theo số dư đầu năm, chỗ chưa chắc in “…” kèm nút; LCTT: lãi dự thu, lợi nhuận đã trả, lãi vay; Soát trên Word gõ Enter thêm dòng, thêm dòng bảng; Excel tên đối tượng sạch như Word",
+  "ban": "1.18.0",
+  "ngay": "2026-12-27",
+  "ghiChu": "Chạy triệt để: việc thiếu dữ liệu gom một bảng chỗ chờ, điều app đã tự làm xuống nhật ký; đối chiếu chỉ giữa các chỉ tiêu báo cáo; sửa khối chữ ký, LCTT, thuyết minh, bên liên quan theo lỗi đã gửi; Excel đã lập + sổ bù thuyết minh trống; mẫu Excel gọn; nút Báo lỗi gửi thẳng.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.17.9.paco",
-    "url": "releases/Cap_nhat_PACO_1.17.9.paco",
-    "ma": "9fb592d3374b",
-    "sha256": "29e9fdcac29f9212cff1bf661e9261805b059f1a4549f1373b764408fe5de215",
+    "tep": "Cap_nhat_PACO_1.18.0.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.0.paco",
+    "ma": "d7c9b4c0cf24",
+    "sha256": "e175ec4106c2aa6b155186dee08ba5c609c055bd26e21dd4cc1a2cd816c8146f",
     "maHoa": "AES-256-GCM"
   }
 }
