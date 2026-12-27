@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.0",
+  "ban": "1.18.1",
   "ngay": "2026-12-27",
-  "ghiChu": "Chạy triệt để: việc thiếu dữ liệu gom một bảng chỗ chờ, điều app đã tự làm xuống nhật ký; đối chiếu chỉ giữa các chỉ tiêu báo cáo; sửa khối chữ ký, LCTT, thuyết minh, bên liên quan theo lỗi đã gửi; Excel đã lập + sổ bù thuyết minh trống; mẫu Excel gọn; nút Báo lỗi gửi thẳng.",
+  "ghiChu": "Word theo mẫu PACO 2026: đề mục, thứ tự thuyết minh, bảng doanh thu, Những thông tin khác không a / b / c. Thuyết minh Tiền in từng ngân hàng, “Bao gồm” có dòng CỘNG. Bảng TSCĐ không tách trang, bỏ số 0 chi tiết. Đầu trang “Mẫu số B …” sát lề phải. Khung hợp đồng vay theo báo cáo năm trước. Excel: mỗi con số một ô kiểm. Báo lỗi: Ctrl V dán ảnh chụp.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.0.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.0.paco",
-    "ma": "d7c9b4c0cf24",
-    "sha256": "e175ec4106c2aa6b155186dee08ba5c609c055bd26e21dd4cc1a2cd816c8146f",
+    "tep": "Cap_nhat_PACO_1.18.1.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.1.paco",
+    "ma": "ab5c997c8536",
+    "sha256": "4b3aa0592d629290939e1f464119ee20d02e827021c01663d60ce535850620dc",
     "maHoa": "AES-256-GCM"
   }
 }
