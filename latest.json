@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.4",
+  "ban": "1.18.5",
   "ngay": "2026-12-28",
-  "ghiChu": "Soát trên Word: kéo lên như trong Word ở mọi trang (chuột phải, Backspace đầu trang, Delete cuối trang); câu chính sách “giá xuất của hàng tồn kho”; mẫu Excel thêm A510-CĐKT, A510-KQKD và canh ngắt trang",
+  "ghiChu": "1.18.5: Soát trên Word có lệnh Xóa dòng trống cho cả dòng trống app tự sinh (chuột phải, Backspace, Delete); xóa xong phần dưới tự chạy lên, Word xuất ra y màn hình, Ctrl+Z hoàn tác",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.4.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.4.paco",
-    "ma": "40312bf89283",
-    "sha256": "f307be8a626b0608fca7c8c1c3614805d2d6db9a310a06d34783f62a75055729",
+    "tep": "Cap_nhat_PACO_1.18.5.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.5.paco",
+    "ma": "c5429fe50f1f",
+    "sha256": "698acfdb30ae10441ed6887c0392ce5649b292b8a4cab68d98ea75b3ae765e98",
     "maHoa": "AES-256-GCM"
   }
 }
