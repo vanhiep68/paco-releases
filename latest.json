@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.2",
+  "ban": "1.18.3",
   "ngay": "2026-12-28",
-  "ghiChu": "Nút “Kéo lên ↑” tại trang còn trống nhiều ở Soát trên Word (bảng TSCĐ / vốn / vay và khối chữ ký giữ nguyên); khung hợp đồng vay không in lại số dư năm trước",
+  "ghiChu": "Màn LCTT ghi rõ số dư tiền đối chiếu với CĐKT mã 110 (dòng 70, dòng 60, ô cộng cột Tự động)",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.2.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.2.paco",
-    "ma": "8f5c85c49f00",
-    "sha256": "51c93d9fdf6c12dc85bb43985572c48e0891641d108559da16438f2581cbcd7e",
+    "tep": "Cap_nhat_PACO_1.18.3.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.3.paco",
+    "ma": "481451ebb494",
+    "sha256": "7f84e8d085f4ef4a7d0b152475941ac9025dc753a772bf4382a067a5e4fa59e5",
     "maHoa": "AES-256-GCM"
   }
 }
