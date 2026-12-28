@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.6",
+  "ban": "1.18.7",
   "ngay": "2026-12-28",
-  "ghiChu": "1.18.6: Soát trên Word – chuột phải vào dòng của bảng thuyết minh có Xóa dòng, kể cả dòng có số (số dồn vào dòng Khác, tổng không đổi, Ctrl+Z hoàn tác)",
+  "ghiChu": "Soát trên Word nhanh hơn: xóa dòng trống, kéo trang, sửa chữ, thêm dòng… chỉ xếp lại trang, không tính lại số. Ô số: nhấp đúp hoặc chuột phải mới mở Sửa số.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.6.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.6.paco",
-    "ma": "a1297a035b1e",
-    "sha256": "668799f522d5f644ff5a742103a4bf44f2ccb3beba25d8ea58dce57babbc1eaf",
+    "tep": "Cap_nhat_PACO_1.18.7.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.7.paco",
+    "ma": "d79277d09d37",
+    "sha256": "43f9b1b79e172ff18732e32bce9689d5aa55eb6e145b2d0735d4fd078fe89871",
     "maHoa": "AES-256-GCM"
   }
 }
