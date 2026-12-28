@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.3",
+  "ban": "1.18.4",
   "ngay": "2026-12-28",
-  "ghiChu": "Màn LCTT ghi rõ số dư tiền đối chiếu với CĐKT mã 110 (dòng 70, dòng 60, ô cộng cột Tự động)",
+  "ghiChu": "Soát trên Word: kéo lên như trong Word ở mọi trang (chuột phải, Backspace đầu trang, Delete cuối trang); câu chính sách “giá xuất của hàng tồn kho”; mẫu Excel thêm A510-CĐKT, A510-KQKD và canh ngắt trang",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.3.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.3.paco",
-    "ma": "481451ebb494",
-    "sha256": "7f84e8d085f4ef4a7d0b152475941ac9025dc753a772bf4382a067a5e4fa59e5",
+    "tep": "Cap_nhat_PACO_1.18.4.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.4.paco",
+    "ma": "40312bf89283",
+    "sha256": "f307be8a626b0608fca7c8c1c3614805d2d6db9a310a06d34783f62a75055729",
     "maHoa": "AES-256-GCM"
   }
 }
