@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.7",
+  "ban": "1.18.8",
   "ngay": "2026-12-28",
-  "ghiChu": "Soát trên Word nhanh hơn: xóa dòng trống, kéo trang, sửa chữ, thêm dòng… chỉ xếp lại trang, không tính lại số. Ô số: nhấp đúp hoặc chuột phải mới mở Sửa số.",
+  "ghiChu": "Thuyết minh chi tiết dự phòng phải thu theo đối tượng, cho vay theo bên vay, thẻ thuyết minh tự do (khoản mục chưa có thẻ + tự thêm); Excel: giữ thuyết minh tự thêm khi sửa nhanh trên Word",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.7.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.7.paco",
-    "ma": "d79277d09d37",
-    "sha256": "43f9b1b79e172ff18732e32bce9689d5aa55eb6e145b2d0735d4fd078fe89871",
+    "tep": "Cap_nhat_PACO_1.18.8.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.8.paco",
+    "ma": "f3f233e7f712",
+    "sha256": "92e88e4a7c95977bb77caf8522650110a68cabe5677243d426ce2dc78dafb957",
     "maHoa": "AES-256-GCM"
   }
 }
