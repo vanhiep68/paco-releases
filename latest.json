@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.10",
+  "ban": "1.18.11",
   "ngay": "2026-12-29",
-  "ghiChu": "Soát trên Word: xóa dòng không phải chờ – dòng mất ngay, app xếp lại trang ở nền một lần sau khi ngừng tay; chỉ vẽ lại trang có thay đổi; bảng vay, đầu tư dòng không có số cũng nhanh",
+  "ghiChu": "Thẻ TSCĐ: nút ✕ bỏ dòng ghi chú không phát sinh ngay tại dòng; câu thêm đứng dưới ghi chú app viết, kéo hoặc Alt + ↑ ↓ để đổi chỗ, lề bằng nhau. Kèm bản 1.18.10: xóa dòng ở Soát trên Word không phải chờ",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.10.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.10.paco",
-    "ma": "51585eca2ee0",
-    "sha256": "b90913630814c5066deda8ad6b548b9f78f0d6236fd491350dda4a5d9d9f98d3",
+    "tep": "Cap_nhat_PACO_1.18.11.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.11.paco",
+    "ma": "c85c2f904a53",
+    "sha256": "105f1cd7c479dd503a60435141e6f454de96af888053e9da7077f33ab470086d",
     "maHoa": "AES-256-GCM"
   }
 }
