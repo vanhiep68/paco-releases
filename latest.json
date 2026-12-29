@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.8",
-  "ngay": "2026-12-28",
-  "ghiChu": "Thuyết minh chi tiết dự phòng phải thu theo đối tượng, cho vay theo bên vay, thẻ thuyết minh tự do (khoản mục chưa có thẻ + tự thêm); Excel: giữ thuyết minh tự thêm khi sửa nhanh trên Word",
+  "ban": "1.18.9",
+  "ngay": "2026-12-29",
+  "ghiChu": "Việc chỉ còn sai số liệu và thiếu thông tin thuyết minh; góp ý về khu Lưu ý. Phân loại lại số ghi nhầm xong không còn sinh lệch LCTT. Thẻ thuyết minh theo số của chính nó.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.8.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.8.paco",
-    "ma": "f3f233e7f712",
-    "sha256": "92e88e4a7c95977bb77caf8522650110a68cabe5677243d426ce2dc78dafb957",
+    "tep": "Cap_nhat_PACO_1.18.9.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.9.paco",
+    "ma": "9054692dad86",
+    "sha256": "d4de1a65f64507ee7078847ba5c2e71e494fba761d1642d042cecbdd798f8465",
     "maHoa": "AES-256-GCM"
   }
 }
