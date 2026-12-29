@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.12",
+  "ban": "1.18.13",
   "ngay": "2026-12-29",
-  "ghiChu": "Lập từ Excel: số đầu năm / năm trước của mọi mục giữ theo BCKT năm trước khi Excel để trống; Excel khác BCKT thì Word in số BCKT, tô đỏ, một việc hai nút. Bảng chi phí bán hàng / quản lý bỏ a, b. Menu Báo cáo chính: CĐKT, KQKD, LCTT, TSCĐ, Bảng vay, Vốn.",
+  "ghiChu": "Soát trên Word: chuột phải “Đưa thuyết minh lên đây” (3 thuyết minh lân cận), kéo lên thiếu một dòng tự vừa trang, bảng chi phí bán hàng / quản lý qua trang tại ranh giới hai phần, canh lề; chữ ký “Người đại diện theo pháp luật” theo mẫu; nút “Tới” ở Xuất file tới đúng chỗ; hai câu ghi chú TSCĐ có Dùng / Không dùng; bảng “Lỗi đã gửi” dễ đọc",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.12.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.12.paco",
-    "ma": "538be097c081",
-    "sha256": "6901d17acdc1a81f0f287816f597ff355c87929bd89c95944f8f8f918db98e35",
+    "tep": "Cap_nhat_PACO_1.18.13.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.13.paco",
+    "ma": "b690d1b32939",
+    "sha256": "7d053ecd950a8491aa025f14d00b7fc106bbd760c2397748b256c5a7f5b89bbc",
     "maHoa": "AES-256-GCM"
   }
 }
