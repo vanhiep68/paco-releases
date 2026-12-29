@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.11",
+  "ban": "1.18.12",
   "ngay": "2026-12-29",
-  "ghiChu": "Thẻ TSCĐ: nút ✕ bỏ dòng ghi chú không phát sinh ngay tại dòng; câu thêm đứng dưới ghi chú app viết, kéo hoặc Alt + ↑ ↓ để đổi chỗ, lề bằng nhau. Kèm bản 1.18.10: xóa dòng ở Soát trên Word không phải chờ",
+  "ghiChu": "Lập từ Excel: số đầu năm / năm trước của mọi mục giữ theo BCKT năm trước khi Excel để trống; Excel khác BCKT thì Word in số BCKT, tô đỏ, một việc hai nút. Bảng chi phí bán hàng / quản lý bỏ a, b. Menu Báo cáo chính: CĐKT, KQKD, LCTT, TSCĐ, Bảng vay, Vốn.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.11.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.11.paco",
-    "ma": "c85c2f904a53",
-    "sha256": "105f1cd7c479dd503a60435141e6f454de96af888053e9da7077f33ab470086d",
+    "tep": "Cap_nhat_PACO_1.18.12.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.12.paco",
+    "ma": "538be097c081",
+    "sha256": "6901d17acdc1a81f0f287816f597ff355c87929bd89c95944f8f8f918db98e35",
     "maHoa": "AES-256-GCM"
   }
 }
