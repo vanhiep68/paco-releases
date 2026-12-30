@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.15",
+  "ban": "1.18.16",
   "ngay": "2026-12-30",
-  "ghiChu": "Word nạp lại là bản đang dùng: file Word đã sửa là bản của các bản F sau, app theo các chỗ chắc chắn và liệt kê chỗ chưa theo; thêm lệnh Chèn dòng trống ở Soát trên Word; giữ “ĐVT: VND” ở đề mục thuyết minh đầu; câu Giấy chứng nhận giữ “do … cấp”; sửa báo nhầm thiếu tên quốc gia / thiếu khoảng trắng, dòng bên liên quan nằm dưới, ghi chú TSCĐ bấm Dùng lên Word, thuyết minh dính nhau",
+  "ghiChu": "Báo lỗi: thêm tên người gửi (nhập một lần, máy nhớ) và bốn nút chọn loại lỗi, mỗi loại nhắc điều còn thiếu",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.15.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.15.paco",
-    "ma": "49dff29d6a89",
-    "sha256": "946c5be174555d8e51a317b1adf07f6d7562e1522b2e874a29608da4e3d5f946",
+    "tep": "Cap_nhat_PACO_1.18.16.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.16.paco",
+    "ma": "cf75517b4067",
+    "sha256": "50c8ab3b16e90589087b0b828ddffccc4eb164384964c79e5bd48784d6c1fe80",
     "maHoa": "AES-256-GCM"
   }
 }
