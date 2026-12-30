@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.14",
+  "ban": "1.18.15",
   "ngay": "2026-12-30",
-  "ghiChu": "Chi phí bán hàng / chi phí quản lý doanh nghiệp: khi trang trước trống nhiều thì tách thành hai thuyết minh riêng (không cắt bảng qua trang); chuột phải ở Soát trên Word có Tách / Gộp thuyết minh",
+  "ghiChu": "Word nạp lại là bản đang dùng: file Word đã sửa là bản của các bản F sau, app theo các chỗ chắc chắn và liệt kê chỗ chưa theo; thêm lệnh Chèn dòng trống ở Soát trên Word; giữ “ĐVT: VND” ở đề mục thuyết minh đầu; câu Giấy chứng nhận giữ “do … cấp”; sửa báo nhầm thiếu tên quốc gia / thiếu khoảng trắng, dòng bên liên quan nằm dưới, ghi chú TSCĐ bấm Dùng lên Word, thuyết minh dính nhau",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.14.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.14.paco",
-    "ma": "6c5b8594324b",
-    "sha256": "54ea035ca8f87b5ef56244d51eafc80ab02866bcb9acbd5ae132e0eeaad9ab6c",
+    "tep": "Cap_nhat_PACO_1.18.15.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.15.paco",
+    "ma": "49dff29d6a89",
+    "sha256": "946c5be174555d8e51a317b1adf07f6d7562e1522b2e874a29608da4e3d5f946",
     "maHoa": "AES-256-GCM"
   }
 }
