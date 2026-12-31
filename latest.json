@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.16",
-  "ngay": "2026-12-30",
-  "ghiChu": "Báo lỗi: thêm tên người gửi (nhập một lần, máy nhớ) và bốn nút chọn loại lỗi, mỗi loại nhắc điều còn thiếu",
+  "ban": "1.18.17",
+  "ngay": "2026-12-31",
+  "ghiChu": "Soát trên Word: đề mục có “ĐVT: VND” hiện đúng như Word (không giãn chữ, “ĐVT: VND” sát phải); file Word xuất bỏ nền vàng ở “ĐVT: VND”; chuột phải vào dòng trống ngăn hai thuyết minh có “Chèn dòng trống”.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.16.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.16.paco",
-    "ma": "cf75517b4067",
-    "sha256": "50c8ab3b16e90589087b0b828ddffccc4eb164384964c79e5bd48784d6c1fe80",
+    "tep": "Cap_nhat_PACO_1.18.17.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.17.paco",
+    "ma": "7544c1481a0a",
+    "sha256": "23bc39b4f55ef416eed4d37db5fc704042512d7ce70d746a58b4446b153baf71",
     "maHoa": "AES-256-GCM"
   }
 }
