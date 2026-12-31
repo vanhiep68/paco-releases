@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.17",
+  "ban": "1.18.18",
   "ngay": "2026-12-31",
-  "ghiChu": "Soát trên Word: đề mục có “ĐVT: VND” hiện đúng như Word (không giãn chữ, “ĐVT: VND” sát phải); file Word xuất bỏ nền vàng ở “ĐVT: VND”; chuột phải vào dòng trống ngăn hai thuyết minh có “Chèn dòng trống”.",
+  "ghiChu": "Nạp lại Word đã sửa: số thuyết minh tự chạy theo file, thuyết minh đã xóa trên Word chuyển Không trình bày, chỗ dẫn sai được liệt kê; sửa câu in ở hai nơi chạy theo nhau; Danh mục thuyết minh luôn thấy cột Quyết định",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.17.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.17.paco",
-    "ma": "7544c1481a0a",
-    "sha256": "23bc39b4f55ef416eed4d37db5fc704042512d7ce70d746a58b4446b153baf71",
+    "tep": "Cap_nhat_PACO_1.18.18.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.18.paco",
+    "ma": "20a022945c19",
+    "sha256": "32ff25bbe7af13ba446a4ddf17a487d2b5fa1c20457f88df333a72cca2e56b0b",
     "maHoa": "AES-256-GCM"
   }
 }
