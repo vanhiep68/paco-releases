@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.19",
+  "ban": "1.18.20",
   "ngay": "2026-12-31",
-  "ghiChu": "Nạp lại Word: nhận đúng bảng khi xóa một bảng và đổi tên dòng ở bảng còn lại; bỏ tích “Lấy nguyên file này” thì báo đúng file đang dùng",
+  "ghiChu": "Lập báo cáo theo lối nào cũng trơn: chỉ có BCKT năm trước, có sổ, lập từ Excel – xuất, sửa Word / Excel, nạp lại, thêm dữ liệu sau đều không vướng; bỏ các việc báo nhầm khi thả lại Excel; Word sửa lúc chưa có số năm nay không còn khóa bản chính thức khi đã thêm số",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.19.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.19.paco",
-    "ma": "761ad942c2d6",
-    "sha256": "0b94b8eaf6bf43886dec1f0a3f40279414b3e626405fe8707440f7711c304b1b",
+    "tep": "Cap_nhat_PACO_1.18.20.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.20.paco",
+    "ma": "5f2fae56b7ba",
+    "sha256": "caf1d655a138e2faa3eb91b5e1975891eaa784020986ff3f8aad11937d4c98bd",
     "maHoa": "AES-256-GCM"
   }
 }
