@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.22",
+  "ban": "1.18.23",
   "ngay": "2027-01-01",
-  "ghiChu": "Việc chỉ còn việc chặn in (còn lại về khu Lưu ý); bấm chỗ báo việc là tới đúng chỗ cần làm; số lệch cùng gốc chỉ báo một việc ở gốc",
+  "ghiChu": "Thao tác cột ở mọi bảng thuyết minh: kéo đổi chỗ cột (tay kéo, chuột phải, Alt + mũi tên); thêm / xóa cột ở cả lưới Vay, TSCĐ, Vốn và cột lên Word đúng thứ tự; cột đang ẩn vì bằng 0 được mời ra khi thêm cột; cột chưa lên Word được thì báo ngay tại bảng; nhật ký sửa số ghi đúng số cũ của cột mới.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.22.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.22.paco",
-    "ma": "7a17918ef45f",
-    "sha256": "725c58d102c591c9ac17d02edaad9e9e87e703fcb9f7292e9136670308323274",
+    "tep": "Cap_nhat_PACO_1.18.23.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.23.paco",
+    "ma": "754a90501a70",
+    "sha256": "e9854e259e49c91e3f2d8341b349a8618e5e328bdf1ee12d79441f811e80a3b1",
     "maHoa": "AES-256-GCM"
   }
 }
