@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.20",
-  "ngay": "2026-12-31",
-  "ghiChu": "Lập báo cáo theo lối nào cũng trơn: chỉ có BCKT năm trước, có sổ, lập từ Excel – xuất, sửa Word / Excel, nạp lại, thêm dữ liệu sau đều không vướng; bỏ các việc báo nhầm khi thả lại Excel; Word sửa lúc chưa có số năm nay không còn khóa bản chính thức khi đã thêm số",
+  "ban": "1.18.21",
+  "ngay": "2027-01-01",
+  "ghiChu": "Soát trên Word: thêm “Đẩy qua trang sau”, trang trước trống thì tự nới đều dòng bảng, trang chữ ký không đứng riêng. Lập từ Excel / Excel + sổ: hết các chỗ báo sai, hết lệch 1 đồng.",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.20.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.20.paco",
-    "ma": "5f2fae56b7ba",
-    "sha256": "caf1d655a138e2faa3eb91b5e1975891eaa784020986ff3f8aad11937d4c98bd",
+    "tep": "Cap_nhat_PACO_1.18.21.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.21.paco",
+    "ma": "ccd9f99268f5",
+    "sha256": "6cb4781d83f2007d2806be252709a2253065de23abf5111c1e7bc9dc5cc4cf17",
     "maHoa": "AES-256-GCM"
   }
 }
