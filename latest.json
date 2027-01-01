@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.24",
+  "ban": "1.18.25",
   "ngay": "2027-01-01",
-  "ghiChu": "Đối chiếu thuyết minh nhận cột theo bản chất (gốc của cột, phép cộng ngang) – kéo, đổi tên, chèn cột không còn sinh lệch giả; chưa chắc cột thì chỉ ghi Lưu ý, không chặn in; nhật ký sửa số bỏ dòng của cột đã xóa",
+  "ghiChu": "Dấu đối chiếu tại ô, thẻ và việc dùng chung một phép so (lệch 1 đồng là lệch, ô đỏ nào cũng có việc); số gõ tay app không bù sang ô khác; nút Sáng / Tối ngay trên thanh trên; màn LCTT kéo xuống không mất dòng tiêu đề",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.24.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.24.paco",
-    "ma": "c47d7992e630",
-    "sha256": "9b344b7463e8d9e9529dbdc3551d8a68174bc420fc8543b3d8b11012ba98fa97",
+    "tep": "Cap_nhat_PACO_1.18.25.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.25.paco",
+    "ma": "3a106e653bd9",
+    "sha256": "2bdb9bb53be3d769bdd8632edf0deace7868a5e2bf4e3473a17ee4685962aed5",
     "maHoa": "AES-256-GCM"
   }
 }
