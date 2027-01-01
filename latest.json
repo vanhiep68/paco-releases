@@ -1,14 +1,14 @@
 {
-  "ban": "1.18.21",
+  "ban": "1.18.22",
   "ngay": "2027-01-01",
-  "ghiChu": "Soát trên Word: thêm “Đẩy qua trang sau”, trang trước trống thì tự nới đều dòng bảng, trang chữ ký không đứng riêng. Lập từ Excel / Excel + sổ: hết các chỗ báo sai, hết lệch 1 đồng.",
+  "ghiChu": "Việc chỉ còn việc chặn in (còn lại về khu Lưu ý); bấm chỗ báo việc là tới đúng chỗ cần làm; số lệch cùng gốc chỉ báo một việc ở gốc",
   "coKhoa": null,
   "khongKhoa": null,
   "chung": {
-    "tep": "Cap_nhat_PACO_1.18.21.paco",
-    "url": "releases/Cap_nhat_PACO_1.18.21.paco",
-    "ma": "ccd9f99268f5",
-    "sha256": "6cb4781d83f2007d2806be252709a2253065de23abf5111c1e7bc9dc5cc4cf17",
+    "tep": "Cap_nhat_PACO_1.18.22.paco",
+    "url": "releases/Cap_nhat_PACO_1.18.22.paco",
+    "ma": "7a17918ef45f",
+    "sha256": "725c58d102c591c9ac17d02edaad9e9e87e703fcb9f7292e9136670308323274",
     "maHoa": "AES-256-GCM"
   }
 }
